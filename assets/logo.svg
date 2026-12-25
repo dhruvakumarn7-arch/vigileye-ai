@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="VigilEye AI Logo">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="eyeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="108" height="108" rx="24" fill="url(#bgGrad)" stroke="#38BDF8" stroke-width="2.5"/>
+  <!-- Outer Eye Contour -->
+  <path d="M22 60 C36 34, 84 34, 98 60 C84 86, 36 86, 22 60 Z" fill="none" stroke="url(#eyeGrad)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Iris Ring -->
+  <circle cx="60" cy="60" r="15" fill="none" stroke="#38BDF8" stroke-width="3.5"/>
+  <!-- Pupil -->
+  <circle cx="60" cy="60" r="6.5" fill="#22D3EE"/>
+  <!-- AI Landmark Nodes -->
+  <circle cx="22" cy="60" r="3" fill="#F8FAFC"/>
+  <circle cx="98" cy="60" r="3" fill="#F8FAFC"/>
+  <circle cx="48" cy="43" r="2.5" fill="#38BDF8"/>
+  <circle cx="72" cy="43" r="2.5" fill="#38BDF8"/>
+  <circle cx="48" cy="77" r="2.5" fill="#38BDF8"/>
+  <circle cx="72" cy="77" r="2.5" fill="#38BDF8"/>
+</svg>

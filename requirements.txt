@@ -1,0 +1,15 @@
+# Core AI & Computer Vision
+mediapipe>=1.0.0
+opencv-python-headless>=4.10.0
+numpy>=2.0.0
+
+# Web Dashboard & Browser-Based Webcam Streaming
+streamlit>=1.45.0
+streamlit-webrtc>=0.60.0
+av>=12.0.0
+
+# Audio Warning System
+pygame>=2.6.0
+
+# Testing
+pytest>=8.0.0

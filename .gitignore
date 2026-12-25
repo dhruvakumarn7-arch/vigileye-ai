@@ -1,0 +1,25 @@
+# Python environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Local data & generated databases
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+!data/.gitkeep
+
+# Optional downloaded model caches (or remove if vendoring model)
+models/*.task
+!models/.gitkeep
+
+# Environment & IDE files
+.env
+.vscode/
+.idea/
+*.log
